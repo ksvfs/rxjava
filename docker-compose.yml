@@ -1,0 +1,5 @@
+services:
+  rxjava:
+    build:
+      context: .
+      dockerfile: Dockerfile
